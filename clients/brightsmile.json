@@ -1,0 +1,67 @@
+{
+  "id": "brightsmile",
+  "business": {
+    "name": "Bright Smile Dental",
+    "industry": "Dental office",
+    "phone": "+12025551000",
+    "address": "123 Main St, Washington, DC 20001",
+    "email": "front@brightsmile.example",
+    "website": "https://brightsmile.example",
+    "timezone": "America/New_York"
+  },
+  "hours": {
+    "monday": { "open": "08:00", "close": "17:00" },
+    "tuesday": { "open": "08:00", "close": "17:00" },
+    "wednesday": { "open": "08:00", "close": "17:00" },
+    "thursday": { "open": "08:00", "close": "17:00" },
+    "friday": { "open": "08:00", "close": "15:00" },
+    "saturday": null,
+    "sunday": null
+  },
+  "greeting": {
+    "en": "Thank you for calling Bright Smile Dental! This is the front desk. How can I help you today?",
+    "es": "Gracias por llamar a Bright Smile Dental. Habla la recepcion. Como puedo ayudarle hoy?"
+  },
+  "services": [
+    "Cleanings and check-ups",
+    "Fillings and crowns",
+    "Teeth whitening",
+    "Emergency dental visits",
+    "New patient exams"
+  ],
+  "faqs": [
+    { "q": "Do you take new patients?", "a": "Yes, we're happily accepting new patients. I can book your first exam right now." },
+    { "q": "Do you take insurance?", "a": "We accept most major dental insurance. Bring your card to your first visit and we'll verify coverage." },
+    { "q": "Where are you located?", "a": "We're at 123 Main St, Washington, DC 20001, with free parking in back." },
+    { "q": "What are your hours?", "a": "We're open Monday to Thursday 8 to 5, and Friday 8 to 3." },
+    { "q": "Do you handle emergencies?", "a": "Yes. If you're in pain, I can get you the soonest available emergency slot or connect you with the team." }
+  ],
+  "scheduling": {
+    "enabled": true,
+    "calendarId": "brightsmile-demo@group.calendar.google.com",
+    "defaultDurationMin": 30,
+    "appointmentTypes": ["New patient exam", "Cleaning", "Emergency visit", "Consultation"]
+  },
+  "transfer": {
+    "enabled": true,
+    "number": "+12025551001",
+    "reason": "Transfer to a team member for billing questions, complex issues, or on caller request."
+  },
+  "voicemail": {
+    "enabled": true,
+    "afterHoursOnly": false,
+    "prompt": "I can take a message and have the team call you back. What's your name, number, and what's this about?"
+  },
+  "notifications": {
+    "ownerEmail": "front@brightsmile.example",
+    "ownerSms": "+12025551001"
+  },
+  "languages": ["en", "es"],
+  "features": {
+    "appointments": true,
+    "transfer": true,
+    "voicemail": true,
+    "leadCapture": true,
+    "crisis": false
+  }
+}

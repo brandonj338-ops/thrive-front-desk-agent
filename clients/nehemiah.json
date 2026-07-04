@@ -1,0 +1,48 @@
+{
+  "id": "nehemiah",
+  "business": {
+    "name": "Project Nehemiah",
+    "industry": "Christ-centered reentry ministry",
+    "phone": "+12025552000",
+    "address": "4224 Fort Dupont St. SE, Washington, DC 20020",
+    "email": "info@project-nehemiah.com",
+    "website": "https://project-nehemiah.com",
+    "timezone": "America/New_York"
+  },
+  "hours": {
+    "monday": { "open": "09:00", "close": "17:00" },
+    "tuesday": { "open": "09:00", "close": "17:00" },
+    "wednesday": { "open": "09:00", "close": "17:00" },
+    "thursday": { "open": "09:00", "close": "17:00" },
+    "friday": { "open": "09:00", "close": "16:00" },
+    "saturday": null,
+    "sunday": null
+  },
+  "greeting": {
+    "en": "Thank you for calling Project Nehemiah! You can speak with me in English or Spanish. How can I help you today?",
+    "es": "Gracias por llamar a Project Nehemiah. Puede hablar conmigo en ingles o espanol. Como puedo ayudarle?"
+  },
+  "services": [
+    "Reentry mentoring and support for returning citizens",
+    "Recovery support",
+    "Housing stability guidance",
+    "Volunteer opportunities",
+    "Donations and partnerships"
+  ],
+  "faqs": [
+    { "q": "What does Project Nehemiah do?", "a": "We're a Christ-centered reentry ministry helping returning citizens, people in recovery, and those facing housing instability move toward lasting stability through mentoring and practical support." },
+    { "q": "Where are you located?", "a": "We're at 4224 Fort Dupont St. SE, Washington, DC 20020." },
+    { "q": "How can I help?", "a": "We have volunteer roles and welcome donors and partners. I can sign you up or take your details." }
+  ],
+  "scheduling": {
+    "enabled": true,
+    "calendarId": "tre-demo-calendar-id@group.calendar.google.com",
+    "defaultDurationMin": 30,
+    "appointmentTypes": ["Intake appointment", "Volunteer onboarding", "Donor meeting"]
+  },
+  "transfer": { "enabled": true, "number": "+12025552001", "reason": "Transfer to staff on request or for sensitive matters." },
+  "voicemail": { "enabled": true, "afterHoursOnly": true, "prompt": "I can take a message for the team. What's your name, number, and message?" },
+  "notifications": { "ownerEmail": "info@project-nehemiah.com", "ownerSms": "+12025552001" },
+  "languages": ["en", "es"],
+  "features": { "appointments": true, "transfer": true, "voicemail": true, "leadCapture": true, "crisis": true }
+}

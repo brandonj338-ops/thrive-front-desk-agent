@@ -1,0 +1,58 @@
+{
+  "id": "CLIENT_ID_lowercase_no_spaces",
+  "business": {
+    "name": "Business Name",
+    "industry": "e.g. Law firm / Salon / HVAC / Clinic",
+    "phone": "+1XXXXXXXXXX",
+    "address": "Street, City, State ZIP",
+    "email": "front@business.com",
+    "website": "https://business.com",
+    "timezone": "America/New_York"
+  },
+  "hours": {
+    "monday": { "open": "09:00", "close": "17:00" },
+    "tuesday": { "open": "09:00", "close": "17:00" },
+    "wednesday": { "open": "09:00", "close": "17:00" },
+    "thursday": { "open": "09:00", "close": "17:00" },
+    "friday": { "open": "09:00", "close": "17:00" },
+    "saturday": null,
+    "sunday": null
+  },
+  "greeting": {
+    "en": "Thank you for calling BUSINESS NAME! How can I help you today?",
+    "es": "Gracias por llamar a BUSINESS NAME. Como puedo ayudarle hoy?"
+  },
+  "services": ["Service 1", "Service 2", "Service 3"],
+  "faqs": [
+    { "q": "Common question 1?", "a": "Answer 1." },
+    { "q": "Common question 2?", "a": "Answer 2." }
+  ],
+  "scheduling": {
+    "enabled": true,
+    "calendarId": "client-calendar-id@group.calendar.google.com",
+    "defaultDurationMin": 30,
+    "appointmentTypes": ["Type A", "Type B"]
+  },
+  "transfer": {
+    "enabled": true,
+    "number": "+1XXXXXXXXXX",
+    "reason": "When to hand off to a human."
+  },
+  "voicemail": {
+    "enabled": true,
+    "afterHoursOnly": false,
+    "prompt": "I can take a message and have someone call you back. What's your name, number, and what's this regarding?"
+  },
+  "notifications": {
+    "ownerEmail": "owner@business.com",
+    "ownerSms": "+1XXXXXXXXXX"
+  },
+  "languages": ["en", "es"],
+  "features": {
+    "appointments": true,
+    "transfer": true,
+    "voicemail": true,
+    "leadCapture": true,
+    "crisis": false
+  }
+}
